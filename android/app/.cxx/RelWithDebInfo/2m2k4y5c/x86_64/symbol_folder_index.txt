@@ -1,0 +1,1 @@
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/build/intermediates/cxx/RelWithDebInfo/2m2k4y5c/obj/x86_64

@@ -1,0 +1,1 @@
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/build/intermediates/cxx/Debug/1y1c5918/obj/arm64-v8a

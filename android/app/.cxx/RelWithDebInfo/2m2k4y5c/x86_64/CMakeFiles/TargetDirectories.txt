@@ -1,0 +1,12 @@
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/.cxx/RelWithDebInfo/2m2k4y5c/x86_64/CMakeFiles/appmodules.dir
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/.cxx/RelWithDebInfo/2m2k4y5c/x86_64/CMakeFiles/edit_cache.dir
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/.cxx/RelWithDebInfo/2m2k4y5c/x86_64/CMakeFiles/rebuild_cache.dir
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/.cxx/RelWithDebInfo/2m2k4y5c/x86_64/rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/.cxx/RelWithDebInfo/2m2k4y5c/x86_64/rnreanimated_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/.cxx/RelWithDebInfo/2m2k4y5c/x86_64/rnreanimated_autolinked_build/CMakeFiles/rebuild_cache.dir
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/.cxx/RelWithDebInfo/2m2k4y5c/x86_64/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/.cxx/RelWithDebInfo/2m2k4y5c/x86_64/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/.cxx/RelWithDebInfo/2m2k4y5c/x86_64/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/.cxx/RelWithDebInfo/2m2k4y5c/x86_64/rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/.cxx/RelWithDebInfo/2m2k4y5c/x86_64/rnscreens_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/pixel38developer/Desktop/Projects/Alert/AlertApp/android/app/.cxx/RelWithDebInfo/2m2k4y5c/x86_64/rnscreens_autolinked_build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "776004749689",
+    "project_id": "alert-db5fa",
+    "storage_bucket": "alert-db5fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776004749689:android:81ea16786ff15b6bb687a8",
+        "android_client_info": {
+          "package_name": "com.alertapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfZOLK2V2gSG_18jH85oykSmCqFYREoGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
